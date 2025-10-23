@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Jarvis: Personal AI Diary & Assistant",
+  "description": "An AI-powered personal diary that helps you reflect on your day, plan for tomorrow, and provides tools like an AI image editor to enhance your creative expression. Log your thoughts, moods, and events, and let Jarvis provide smart summaries and suggestions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
